@@ -11,7 +11,7 @@ A small python project on scanning ports and formatting them into json or html f
 **Python 3** (python packages like sys to exit, socket to connect to ports, json, and datetime to export to json)
 ## Usage
 ```bash
-python3 scanner.py
+python3 main.py
 ```
 
 ## What I learned through this project(reflection)
