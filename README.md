@@ -12,6 +12,7 @@ A small python project on scanning ports and formatting them into json or html f
 ## Usage
 ```bash
 python3 scanner.py
+```
 
 ## What I learned through this project(reflection)
 I refreshed my knowledge on DNS, ports, IPv4 and IPv6. I learned more deeply about TCP and UDP ports. A little bit of python package 'socket'.
